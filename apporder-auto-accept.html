@@ -12,9 +12,17 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>앱오더 자동수락 · 점주 도구함</title>
-    <meta name="description" content="앱오더·배민·쿠팡·요기요 주문을 포스기가 알아서 수락하는 무료 프로그램. 메모리 사용량 1/10, 윈도우7 포스 지원. 설치 방법과 사용 방법.">
+    <meta name="description" content="앱오더·배민·쿠팡·요기요 주문을 포스기가 자동으로 수락하는 무료 프로그램. 토스 앱오더와 윈도우7 포스기 지원. 설치 방법, 사용 방법, 문제 해결.">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="점주 도구함">
+    <meta property="og:title" content="앱오더 자동수락 · 점주 도구함">
+    <meta property="og:description" content="앱오더·배민·쿠팡·요기요 주문을 포스기가 자동으로 수락하는 무료 프로그램">
+    <meta property="og:url" content="https://coffee-manager.github.io/compose-apps/apporder-auto-accept.html">
+    <meta property="og:image" content="https://coffee-manager.github.io/compose-apps/img/share.png">
+    <link rel="icon" type="image/png" href="img/icon.png">
+    <link rel="apple-touch-icon" href="img/icon.png">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-    <link rel="stylesheet" href="css/site.css?v=20261111">
+    <link rel="stylesheet" href="css/site.css?v=20261224-2">
 </head>
 <body>
 <header class="top">
@@ -34,70 +42,86 @@
     <section class="wrap app-hero">
         <div>
             <h1>앱오더 자동수락</h1>
-            <p class="lead">
-                앱오더·배민·쿠팡·요기요 주문이 들어오면 포스기가 알아서 수락합니다.
-                손님 응대 중에도, 음료 만드는 중에도 주문을 놓치지 않아요.
-            </p>
+            <ul class="lead points">
+                <li>앱오더·배민·쿠팡·요기요 주문 자동 수락</li>
+                <li>손님 응대 중에도, 음료 만드는 중에도 알아서 수락</li>
+            </ul>
             <p class="where">포스기(Windows)에 설치 · 무료</p>
-            <figure class="shot" style="margin-top: 36px">
-                <img src="img/apporder/auto-accept.svg" width="800" height="456" alt="앱오더·배민·쿠팡이츠·요기요 주문 알림이 포스기에서 자동으로 수락되는 그림">
-                <figcaption>켜 두기만 하면 됩니다.</figcaption>
+            <nav class="toc" aria-label="이 페이지에서 바로 가기">
+                <a href="#install">설치 방법</a>
+                <a href="#check">확인표</a>
+                <a href="#use">사용 방법</a>
+                <a href="#help">문제 해결</a>
+            </nav>
+            <figure class="shot">
+                <a href="img/apporder/auto-accept.svg" data-zoom><img src="img/apporder/auto-accept.svg" width="800" height="456" alt="앱오더·배민·쿠팡이츠·요기요 주문 알림이 포스기에서 자동으로 수락되는 그림"></a>
+                <figcaption>켜 두기만 하면 끝</figcaption>
             </figure>
         </div>
 
         <aside class="slip" data-release="apporder-" aria-label="설치 파일">
             <div class="slip-title"><span>최신 버전</span><span>Windows</span></div>
-            <div class="slip-version num" data-r="version">v1.69</div>
+            <div class="slip-version num"><a href="#changes" hidden>바뀐 점</a><span data-r="version">v2.0.11</span></div>
             <hr class="slip-cut">
             <dl>
-                <dt>올린 날</dt><dd data-r="date">2026.11.09</dd>
-                <dt>파일 크기</dt><dd data-r="size">2MB</dd>
-                <dt>설치 위치</dt><dd>D:\AppOrderAuto</dd>
+                <dt>올린 날</dt><dd data-r="date">2026.12.23</dd>
+                <dt class="on-pos">파일 크기</dt><dd class="on-pos" data-r="size">2MB</dd>
+                <dt class="on-pos">설치 위치</dt><dd class="on-pos">D:\AppOrderAuto</dd>
                 <dt>설치할 곳</dt><dd>포스기</dd>
             </dl>
-            <a class="btn btn-get" href="https://github.com/coffee-manager/deploy/releases/download/apporder-latest/compose-apporder-setup.exe">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg>
-                설치 파일 받기
-            </a>
-            <p class="slip-foot">32bit·64bit 구분 없이 하나로 설치돼요.</p>
+            <div class="on-pos">
+                <a class="btn btn-get" href="https://github.com/coffee-manager/deploy/releases/download/apporder-latest/compose-apporder-setup.exe">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg>
+                    설치 파일 받기
+                </a>
+                <p class="slip-foot">윈도우7 이상, 32bit·64bit 공용</p>
+            </div>
+            <div class="on-phone">
+                <a class="btn btn-get" href="#install">포스기 설치 방법 보기</a>
+                <button class="btn" type="button" data-share>이 페이지 공유</button>
+                <p class="slip-foot">설치는 휴대폰이 아닌 포스기에서</p>
+            </div>
         </aside>
     </section>
 
     <section class="section">
         <div class="wrap">
             <div class="section-head">
-                <h2>이런 점이 좋아요</h2>
+                <h2>좋은 점</h2>
             </div>
-            <div class="perks">
+            <div class="perks perks-plain">
                 <div class="perk">
-                    <div>
-                        <h3>메모리 사용량을 1/10로 줄였어요</h3>
-                        <p>프로그램을 처음부터 새로 만들었습니다. 오래된 윈도우7 포스에서도 가볍게 돌아가요.</p>
-                        <p>자동수락이 안 눌리던 매장도 이제 됩니다.</p>
-                    </div>
+                    <h3>메모리 사용량 1/10</h3>
+                    <ul class="points">
+                        <li>새로 만들어 오래된 윈도우7 포스기에서도 가볍게 동작</li>
+                        <li>예전에 자동수락이 안 눌리던 매장도 사용 가능</li>
+                    </ul>
                 </div>
 
                 <div class="perk">
-                    <div>
-                        <h3>주문 알림에 뛰어가지 않아도 돼요</h3>
-                        <p>앱오더 창이 닫혀 있어도 주문이 오면 창을 열어 수락합니다. 배민·쿠팡·요기요 배달 주문도 같이 받아요.</p>
-                        <p>창 가운데 버튼을 한 번 누르면 잠시 멈추고, 다시 누르면 이어서 동작합니다.</p>
-                    </div>
+                    <h3>주문 알림에 뛰어갈 필요 없음</h3>
+                    <ul class="points">
+                        <li>앱오더 창이 닫혀 있어도 주문이 오면 창을 열어 수락</li>
+                        <li>배민·쿠팡·요기요는 배달과 포장 주문 모두 수락</li>
+                        <li>토스 앱오더도 지원, 접수 시간 선택 가능</li>
+                        <li>창 가운데 버튼 한 번으로 잠시 멈춤, 다시 누르면 재개</li>
+                    </ul>
                 </div>
 
                 <div class="perk">
-                    <div>
-                        <h3>우리 매장에 맞게 바꿔요</h3>
-                        <p>앱오더·배민 포장·배민 배달·쿠팡·요기요를 따로 켜고 끕니다. 쿠팡 조리시간(바로 수락·5분·10분 추가), 영업시간에만 수락, 자동으로 포장 완료할 주문 개수도 정할 수 있어요.</p>
-                        <p>배민·쿠팡·요기요 배달 자동수락을 새로 넣었어요.</p>
-                    </div>
+                    <h3>우리 매장에 맞게 설정</h3>
+                    <ul class="points">
+                        <li>배달앱마다 배달·포장 따로 켜고 끄기, 준비·조리시간 추가</li>
+                        <li>영업시간에만 수락, 자동 포장 완료</li>
+                    </ul>
                 </div>
 
                 <div class="perk">
-                    <div>
-                        <h3>켜는 걸 잊어도 괜찮아요</h3>
-                        <p>Windows가 켜질 때 함께 실행되고, 창을 닫아도 화면 오른쪽 아래 트레이에서 계속 동작합니다. 시작할 때 창을 숨길 수도 있어요. 모두 옵션에서 바꿀 수 있습니다.</p>
-                    </div>
+                    <h3>켜는 걸 잊어도 괜찮음</h3>
+                    <ul class="points">
+                        <li>Windows가 켜질 때 함께 실행, 시작할 때 창 숨기기 가능</li>
+                        <li>창을 닫아도 화면 오른쪽 아래 트레이에서 계속 동작</li>
+                    </ul>
                 </div>
             </div>
         </div>
@@ -107,38 +131,85 @@
         <div class="wrap">
             <div class="section-head">
                 <h2>설치 방법</h2>
-                <p>포스기에서 순서대로 따라 하세요. 3분이면 끝나요.</p>
+                <p>포스기에서 순서대로 3분</p>
             </div>
             <ol class="steps">
                 <li>
-                    <h3>포스기에서 이 페이지 열기</h3>
-                    <p>포스기 인터넷 창 주소창에 아래 주소를 입력하고, 목록에서 <b>앱오더 자동수락</b>을 누르세요.</p>
-                    <p class="tip"><strong data-site-url>https://coffee-manager.github.io/compose-apps</strong></p>
+                    <h3>포스기에서 이 사이트 열기</h3>
+                    <ul class="points">
+                        <li>포스기 인터넷 창 주소창에 아래 주소 입력</li>
+                        <li>목록에서 <b>앱오더 자동수락</b> 누르기</li>
+                    </ul>
+                    <div class="tip addr">
+                        <strong data-site-url><span>coffee-manager.github.io/</span><span>compose-apps</span></strong>
+                        <button class="btn" type="button" data-copy-site data-copy-done="주소 복사됨">주소 복사</button>
+                    </div>
                 </li>
                 <li>
-                    <h3>[설치 파일 받기] 누르기</h3>
-                    <p><b>compose-apporder-setup.exe</b> 파일이 내려받아집니다.</p>
-                    <p class="tip">브라우저가 “자주 다운로드되는 파일이 아닙니다”라고 하면 파일 옆 <kbd>⋯</kbd> → <kbd>유지</kbd>를 누르세요.</p>
-                </li>
-                <li>
-                    <h3>받은 파일 실행</h3>
-                    <p>다운로드 목록이나 ‘다운로드’ 폴더에서 파일을 두 번 누르세요.</p>
-                    <p class="tip">파란 <strong>Windows의 PC 보호</strong> 창이 뜨면 <kbd>추가 정보</kbd> → <kbd>실행</kbd>을 누르세요. 개인이 만든 프로그램이라 인증서가 없어서 나오는 안내예요.</p>
+                    <h3>[설치 파일 받기] → 받은 파일 실행</h3>
+                    <ul class="points">
+                        <li><b>compose-apporder-setup.exe</b> 저장 후 ‘다운로드’ 폴더에서 두 번 누르기</li>
+                    </ul>
+                    <p class="tip">“자주 다운로드되는 파일이 아닙니다”가 나오면 파일 옆 <kbd>⋯</kbd> → <kbd>유지</kbd></p>
+                    <p class="tip">파란 <strong>Windows의 PC 보호</strong> 창이 나오면 <kbd>추가 정보</kbd> → <kbd>실행</kbd>. 개인이 만든 프로그램이라 인증서가 없어 나오는 안내</p>
                 </li>
                 <li>
                     <h3>[다음] → [설치]</h3>
-                    <p>관리자 권한은 필요 없어요. 기본으로 <b>D:\AppOrderAuto</b>에 설치됩니다. D 드라이브가 없는 포스기는 <b>C:\AppOrderAuto</b>에 설치돼요. 설치 화면에서 다른 폴더를 고를 수도 있어요.</p>
+                    <ul class="points">
+                        <li>관리자 권한 필요 없음</li>
+                        <li>기본 설치 폴더는 <b>D:\AppOrderAuto</b>, D 드라이브가 없으면 <b>C:\AppOrderAuto</b></li>
+                        <li>설치 화면에서 다른 폴더 선택 가능</li>
+                    </ul>
                 </li>
                 <li>
                     <h3>바탕화면의 ‘앱오더 자동수락’ 실행</h3>
-                    <p>‘앱오더 자동수락 동작 중’ 창이 뜨면 끝입니다. 다음부터는 Windows가 켜질 때 알아서 실행돼요.</p>
-                    <p class="tip"><strong>예전 압축파일(zip) 버전을 쓰셨다면</strong> 트레이에서 예전 프로그램을 종료한 뒤 설치하세요. 설정은 그대로 이어지고, 예전 바로가기는 지워도 됩니다.</p>
+                    <ul class="points">
+                        <li>‘앱오더 자동수락 동작 중’ 창이 뜨면 설치 완료</li>
+                        <li>다음부터는 Windows가 켜질 때 자동 실행</li>
+                    </ul>
+                    <p class="tip"><strong>예전 압축파일(zip) 버전 사용 매장</strong>은 트레이에서 예전 프로그램 종료 후 설치. 설정은 그대로, 예전 바로가기는 지워도 됨</p>
                 </li>
             </ol>
         </div>
     </section>
 
-    <section class="section">
+    <section class="section" id="check">
+        <div class="wrap">
+            <div class="section-head">
+                <h2>설치 뒤 확인표</h2>
+                <p>설치하면 아래 값으로 바로 동작. 다르게 쓰려면 창 위 메뉴 [옵션]에서 바꾸고 [저장]</p>
+            </div>
+            <dl class="sheet">
+                <div>
+                    <dt>앱오더</dt>
+                    <dd>바로 수락. 토스를 쓰는 매장은 <a href="#toss">토스 앱오더로 변경</a></dd>
+                </div>
+                <div>
+                    <dt>배민</dt>
+                    <dd>배달·포장 수락, 배달 준비시간 <b>6분 추가</b></dd>
+                </div>
+                <div>
+                    <dt>쿠팡</dt>
+                    <dd>배달·포장 수락, 배달 조리시간 <b>10분 추가</b></dd>
+                    <dd><b>쿠팡이츠 POS의 ‘팝업으로 주문 수락’을 켜야 동작.</b> <a href="#coupang">켜는 방법</a></dd>
+                </div>
+                <div>
+                    <dt>요기요</dt>
+                    <dd>배달·포장 수락</dd>
+                </div>
+                <div>
+                    <dt>포장 완료</dt>
+                    <dd><b>자동으로 누름.</b> 주문 뒤 5분이 지나거나 목록 맨 아래 세 줄에 들면 완료 처리. <a href="#auto-ready">끄는 방법</a></dd>
+                </div>
+                <div>
+                    <dt>영업시간</dt>
+                    <dd>시간 제한 없음. 정한 시간에만 받으려면 ‘영업시간에만 자동수락’ 켜기</dd>
+                </div>
+            </dl>
+        </div>
+    </section>
+
+    <section class="section" id="use">
         <div class="wrap">
             <div class="section-head">
                 <h2>사용 방법</h2>
@@ -146,61 +217,130 @@
             <div class="howto">
                 <div>
                     <h3>멈추기 / 다시 켜기</h3>
-                    <p>창 가운데 버튼을 누릅니다. ‘동작 중’이면 수락하고, ‘미 동작 중’이면 멈춘 상태예요.</p>
+                    <ul class="points">
+                        <li>창 가운데 버튼으로 전환</li>
+                        <li>‘동작 중’은 자동 수락, ‘미 동작 중’은 멈춤</li>
+                    </ul>
                 </div>
                 <div>
                     <h3>설정 바꾸기</h3>
-                    <p>창 위 메뉴의 [옵션]을 눌러 바꾸고 [저장]을 누르세요.</p>
+                    <ul class="points">
+                        <li>창 위 메뉴 [옵션]에서 바꾸고 [저장]</li>
+                    </ul>
                 </div>
                 <div>
                     <h3>창이 안 보일 때</h3>
-                    <p>화면 오른쪽 아래 트레이(^)에서 아이콘을 두 번 누르면 창이 다시 열려요. 완전히 끄려면 아이콘을 오른쪽 클릭 → Exit.</p>
+                    <ul class="points">
+                        <li>화면 오른쪽 아래 트레이(^) 아이콘 두 번 누르기</li>
+                        <li>완전히 끄려면 아이콘 오른쪽 클릭 → Exit</li>
+                    </ul>
                 </div>
             </div>
         </div>
     </section>
 
-    <section class="section">
+    <section class="section" id="help">
         <div class="wrap">
             <div class="section-head">
                 <h2>문제 해결</h2>
             </div>
             <div class="faq">
-                <details>
-                    <summary>프로그램은 켜졌는데 주문이 자동수락되지 않아요</summary>
+                <details id="not-accepting">
+                    <summary>켜졌는데 주문이 수락되지 않음</summary>
                     <div class="answer">
-                        <p>대부분 포스 프로그램이 관리자 권한으로 실행돼서 생기는 문제입니다. 옵션에서 바로 고칠 수 있어요.</p>
+                        <ul class="points">
+                            <li>가장 흔한 원인은 관리자 권한으로 실행된 포스 프로그램</li>
+                        </ul>
                         <ol>
                             <li>창 위 메뉴 [옵션]</li>
-                            <li>‘관리자 권한 실행’ 켜기 → [저장]</li>
-                            <li>다시 시작할지 물으면 [예], Windows 권한 허용 창이 뜨면 [예]</li>
+                            <li>‘관리자 권한으로 실행’ 켜기 → [저장]</li>
+                            <li>다시 시작할지 묻는 창에서 [예], Windows 권한 허용 창에서 [예]</li>
                         </ol>
-                        <p>권한 허용 창은 처음 한 번만 떠요. 그래도 안 되면 ‘영업시간에만 자동수락’이 켜져 있는지, 지금이 영업시간 안인지 확인해 주세요.</p>
+                        <ul class="points">
+                            <li>권한 허용 창은 처음 한 번만 표시</li>
+                            <li>그래도 안 되면 ‘영업시간에만 자동수락’이 켜져 있는지, 지금이 영업시간 안인지 확인</li>
+                        </ul>
                     </div>
                 </details>
-                <details>
-                    <summary>배민 포장 주문만 수락되지 않아요</summary>
+                <details id="coupang">
+                    <summary>쿠팡 주문만 수락되지 않음</summary>
                     <div class="answer">
-                        <p>작업표시줄이 ‘자동 숨기기’ 상태면 배민 포장 알림을 찾지 못합니다. 작업표시줄을 오른쪽 클릭 → 작업 표시줄 설정에서 ‘자동으로 숨기기’를 끄고 고정해 주세요.</p>
+                        <ol>
+                            <li>쿠팡이츠 POS 오른쪽 위 톱니바퀴 누르기</li>
+                            <li>[주문 수락]에서 ‘팝업으로 주문 수락’ 켜기</li>
+                            <li>[저장]</li>
+                        </ol>
+                        <ul class="points">
+                            <li>쿠팡이츠 POS는 로그인한 채로 켜 두기</li>
+                            <li>주문 창이 다른 창에 가려지지 않게 배치</li>
+                        </ul>
                     </div>
                 </details>
-                <details>
-                    <summary>“이미 실행 중입니다”라고 나와요</summary>
+                <details id="baemin-yogiyo">
+                    <summary>배민·요기요 주문만 수락되지 않음</summary>
                     <div class="answer">
-                        <p>이미 트레이에서 동작 중이에요. 화면 오른쪽 아래 트레이(^)에서 아이콘을 두 번 누르면 창이 열립니다.</p>
+                        <ul class="points">
+                            <li>[옵션]에서 해당 배달·포장이 켜져 있는지 확인</li>
+                            <li>주문 창이 다른 창에 가려지면 누르지 않음. 겹치는 창은 옆으로 이동</li>
+                        </ul>
                     </div>
                 </details>
-                <details>
-                    <summary>쿠팡·요기요 주문만 수락되지 않아요</summary>
+                <details id="toss">
+                    <summary>토스 앱오더를 쓰는 매장</summary>
                     <div class="answer">
-                        <p>[옵션]에서 쿠팡·요기요 자동수락이 켜져 있는지 확인하세요.</p>
-                        <p>주문 창이 다른 창에 가려져 있으면 누르지 않아요. 앱오더 자동수락 창이나 다른 창이 주문 창을 덮지 않게 옆으로 옮겨 주세요.</p>
+                        <ol>
+                            <li>창 위 메뉴 [옵션]</li>
+                            <li>‘자동수락’ 옆에서 [토스 앱오더] 선택 → [저장]</li>
+                        </ol>
+                        <ul class="points">
+                            <li>앱오더와 토스 앱오더 중 하나만 선택 가능</li>
+                            <li>접수 시간은 바로 접수, 또는 5~20분 중 5분 단위로 선택</li>
+                        </ul>
                     </div>
                 </details>
-                <details>
+                <details id="auto-ready">
+                    <summary>포장 완료가 저절로 눌림</summary>
+                    <div class="answer">
+                        <ul class="points">
+                            <li>‘자동 포장 완료’가 처음부터 켜져 있음</li>
+                            <li>주문 뒤 5분이 지나거나 목록 맨 아래 세 줄에 들면 누름</li>
+                            <li>끄려면 [옵션]에서 ‘자동 포장 완료’ 해제 → [저장]</li>
+                            <li>시간은 5~30분, 줄 수는 1~5줄로 변경 가능</li>
+                        </ul>
+                    </div>
+                </details>
+                <details id="already-running">
+                    <summary>‘이미 실행 중’ 창이 나옴</summary>
+                    <div class="answer">
+                        <ul class="points">
+                            <li>이미 트레이에서 동작 중</li>
+                            <li>화면 오른쪽 아래 트레이(^) 아이콘을 두 번 누르면 창 열림</li>
+                        </ul>
+                    </div>
+                </details>
+                <details id="uninstall">
+                    <summary>그만 쓰기</summary>
+                    <div class="answer">
+                        <ul class="points">
+                            <li>Windows 설정 → 앱에서 ‘앱오더 자동수락’ 제거. 윈도우7은 제어판 → 프로그램 제거</li>
+                            <li>자동 실행 등록과 설치 폴더도 함께 삭제</li>
+                            <li>설정은 남아 있어 다시 설치하면 그대로 사용</li>
+                        </ul>
+                    </div>
+                </details>
+                <details id="etc">
                     <summary>그 밖의 문제</summary>
                     <div class="answer">
-                        <p><a href="https://open.kakao.com/o/s4DLFNYh" target="_blank" rel="noopener noreferrer">개발자 문의</a>로 알려 주세요. 어디까지 했는지, 화면에 무엇이 나오는지 사진과 함께 알려 주시면 더 빨리 도와드릴 수 있어요.</p>
+                        <ul class="points">
+                            <li><a href="https://open.kakao.com/o/s4DLFNYh" target="_blank" rel="noopener noreferrer">개발자 문의</a>로 연락</li>
+                            <li>어디까지 했는지와 화면 사진을 함께 보내면 더 빠른 해결</li>
+                        </ul>
+                    </div>
+                </details>
+                <details id="changes" data-changes="apporder-" hidden>
+                    <summary>최근 바뀐 점</summary>
+                    <div class="answer">
+                        <ol class="changes"></ol>
                     </div>
                 </details>
             </div>
@@ -226,8 +366,8 @@
 <footer class="foot">
     <div class="wrap">
         <div>
-            <p>선의로 만들어 무료로 나누는 프로그램입니다. 사용 중 생긴 문제는 개발자가 책임지기 어려운 점 양해 부탁드립니다.</p>
-            <p>도움이 되셨다면 커피 한잔으로도 충분합니다. 다음 업데이트를 만드는 힘이 됩니다.</p>
+            <p>선의로 만들어 무료로 나누는 프로그램. 사용 중 생긴 문제는 책임지기 어려운 점 양해 부탁.</p>
+            <p>후원은 커피 한잔이면 충분. 다음 업데이트를 만드는 힘.</p>
         </div>
         <nav aria-label="문의">
             <a href="https://open.kakao.com/o/s4DLFNYh" target="_blank" rel="noopener noreferrer">개발자 문의 (카카오톡 오픈채팅)</a>
@@ -235,6 +375,6 @@
         </nav>
     </div>
 </footer>
-<script src="js/site.js?v=20261111"></script>
+<script src="js/site.js?v=20261224-2"></script>
 </body>
 </html>

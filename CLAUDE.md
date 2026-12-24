@@ -19,4 +19,9 @@
 - 릴리스 버전·날짜·크기: https://github.com/coffee-manager/deploy/releases. 페이지의 `data-r` 기본값도 최신으로 맞춘다.
 - 앱오더 대표 그림 `img/apporder/auto-accept.svg` 는 실제 화면이 아닌 그림이라 프로그램 화면이 바뀌어도 그대로 둔다.
 - 마진체크 화면은 `https://margincheck.store/analyze?demo` 를 1280×860, 배율 1.5 로 캡처한다.
+- 휴대폰용 사진은 `*-m.png` 로 따로 둔다. PC용 사진을 바꾸면 같이 바꾼다. 마진체크와 원가 계산기는 390px 너비, 배율 2 로 캡처하고, `members-m.png` 는 `members.png` 의 회원명·휴대폰 번호·잔액 칸만 자른다.
+- 홍보물 만들기(`deposit.html`)의 컵 사진 `img/deposit/promo-cups.webp` 와 `js/promo-picture.js` 의 글자 크기·위치는 `img/deposit/promo-print.png` 에서 가져왔다. 원본이 바뀌면 같이 맞춘다. `js/promo-picture.js` 나 `js/promo.js` 를 고치면 `deposit.html` 의 `?v=` 를 올린다.
+- '최근 바뀐 점'은 릴리스 설명을 적힌 그대로 보여 준다.
+- `css/site.css` 나 `js/site.js` 를 고치면 모든 페이지의 `?v=` 를 함께 올린다.
+- 글은 개조식으로 쓴다. 후원 페이지의 편지글은 예외다. 프로그램 순서는 바꾸지 않는다.
 - 자동 업데이트·Java 안내 문구는 넣지 않는다.

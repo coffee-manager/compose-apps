@@ -12,9 +12,17 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>마진체크 · 점주 도구함</title>
-    <meta name="description" content="배민·쿠팡이츠·요기요·땡겨요 정산 엑셀을 올리면 수수료와 순이익을 보여 주는 무료 웹사이트 마진체크 소개.">
+    <meta name="description" content="배민·쿠팡이츠·요기요·땡겨요 정산 엑셀로 수수료와 순이익을 확인하는 무료 웹사이트 마진체크 소개. 설치와 회원가입 없음.">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="점주 도구함">
+    <meta property="og:title" content="마진체크 · 점주 도구함">
+    <meta property="og:description" content="배달앱 정산 엑셀로 매출, 수수료, 순이익을 확인하는 무료 웹사이트">
+    <meta property="og:url" content="https://coffee-manager.github.io/compose-apps/margin-check.html">
+    <meta property="og:image" content="https://coffee-manager.github.io/compose-apps/img/share.png">
+    <link rel="icon" type="image/png" href="img/icon.png">
+    <link rel="apple-touch-icon" href="img/icon.png">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-    <link rel="stylesheet" href="css/site.css?v=20261111">
+    <link rel="stylesheet" href="css/site.css?v=20261224-2">
 </head>
 <body>
 <header class="top">
@@ -34,20 +42,25 @@
     <section class="wrap app-hero">
         <div>
             <h1>마진체크</h1>
-            <p class="lead">
-                배달앱 정산 엑셀을 올리면 얼마 팔았고, 수수료로 얼마 나갔고, 실제로 얼마 남았는지 보여 줍니다.
-                할인이나 광고를 바꾸면 순이익이 어떻게 달라지는지도 미리 계산해 봐요.
-            </p>
+            <ul class="lead points">
+                <li>배달앱 정산 엑셀로 매출, 수수료, 실제 남은 돈 확인</li>
+                <li>할인이나 광고를 바꿨을 때의 순이익도 미리 계산</li>
+            </ul>
             <p class="where">웹사이트 · 설치·회원가입 없음 · 무료</p>
-            <figure class="shot" style="margin-top: 36px">
-                <img src="img/margincheck/analyze.png" width="1920" height="1290" alt="마진체크 매출 화면. 이 기간 매출과 입금액, 총 매출, 정산액, 주문 건수, 객단가, 일별 매출 그래프">
-                <figcaption>예시 데이터(가상의 카페 매장)로 찍은 화면이에요.</figcaption>
+            <figure class="shot">
+                <a href="img/margincheck/analyze.png" data-zoom="pc">
+                    <picture>
+                        <source media="(max-width: 560px)" srcset="img/margincheck/analyze-m.png" width="780" height="792">
+                        <img src="img/margincheck/analyze.png" width="1920" height="1290" alt="마진체크 매출 화면. 이 기간 매출과 입금액, 총 매출, 정산액, 주문 건수, 객단가">
+                    </picture>
+                </a>
+                <figcaption>예시 데이터(가상의 카페 매장)로 찍은 화면</figcaption>
             </figure>
         </div>
 
         <aside class="slip" aria-label="바로 가기">
             <div class="slip-title"><span>웹사이트</span><span>PC · 휴대폰</span></div>
-            <div class="slip-version">margincheck.store</div>
+            <div class="slip-version slip-site">margincheck<wbr>.store</div>
             <p class="slip-notes">정산 엑셀로 보는 배달 순이익</p>
             <hr class="slip-cut">
             <dl>
@@ -63,46 +76,79 @@
     <section class="section">
         <div class="wrap">
             <div class="section-head">
-                <h2>이런 점이 좋아요</h2>
+                <h2>좋은 점</h2>
             </div>
             <div class="perks">
                 <div class="perk">
                     <div>
-                        <h3>그래서 얼마 남았는지</h3>
-                        <p>매출에서 쿠폰, 중개이용료, 결제수수료, 배달비, 광고비, 부가세를 차례로 빼고, 재료비·인건비 비율만 넣으면 순이익까지 보여 줍니다.</p>
+                        <h3>실제로 남은 돈 확인</h3>
+                        <ul class="points">
+                            <li>매출에서 쿠폰, 중개이용료, 결제수수료, 배달비, 광고비, 부가세를 차례로 차감</li>
+                            <li>재료비·인건비 비율만 넣으면 순이익까지 표시</li>
+                        </ul>
                     </div>
                     <figure class="shot">
-                        <img src="img/margincheck/profit.png" width="1920" height="1290" alt="매출 100%에서 항목별로 빠져 순이익 13.3%가 남는 막대 그래프" loading="lazy">
+                        <a href="img/margincheck/profit.png" data-zoom="pc">
+                            <picture>
+                                <source media="(max-width: 560px)" srcset="img/margincheck/profit-m.png" width="780" height="936">
+                                <img src="img/margincheck/profit.png" width="1920" height="1290" alt="매출 100%에서 항목별로 빠져 순이익 13.3%가 남는 막대 그래프" loading="lazy">
+                            </picture>
+                        </a>
                     </figure>
                 </div>
 
                 <div class="perk">
                     <div>
-                        <h3>수수료가 어디서 새는지</h3>
-                        <p>매출 100원당 실제로 입금된 돈, 가장 크게 빠진 항목을 한 줄로 알려 줘요. 부분취소·환불·보정금 같은 특이건만 따로 모아 봅니다.</p>
+                        <h3>수수료가 새는 곳 찾기</h3>
+                        <ul class="points">
+                            <li>매출 100원당 실제 입금된 돈과 가장 크게 빠진 항목을 한 줄로 표시</li>
+                            <li>부분취소·환불·보정금 같은 특이건만 따로 모아 보기</li>
+                        </ul>
                     </div>
                     <figure class="shot">
-                        <img src="img/margincheck/fee.png" width="1920" height="1290" alt="정산·수수료 화면. 실수령률, 수수료 합계, 가게부담 할인, 정상 정산과 특이건 목록" loading="lazy">
+                        <a href="img/margincheck/fee.png" data-zoom="pc">
+                            <picture>
+                                <source media="(max-width: 560px)" srcset="img/margincheck/fee-m.png" width="780" height="800">
+                                <img src="img/margincheck/fee.png" width="1920" height="1290" alt="정산·수수료 화면. 실수령률, 수수료 합계, 가게부담 할인, 결제수수료 우대 환급" loading="lazy">
+                            </picture>
+                        </a>
                     </figure>
                 </div>
 
                 <div class="perk">
                     <div>
-                        <h3>뭐가 잘 팔렸는지</h3>
-                        <p>메뉴별 판매량과 매출, 요일·시간대별 주문을 봅니다. 주문 시각과 메뉴가 들어 있는 정산 파일(쿠팡이츠 등)에서 볼 수 있어요.</p>
+                        <h3>잘 팔린 메뉴 확인</h3>
+                        <ul class="points">
+                            <li>메뉴별 판매량과 매출, 요일·시간대별 주문</li>
+                            <li>주문 시각과 메뉴가 들어 있는 정산 파일(쿠팡이츠 등)에서 가능</li>
+                        </ul>
                     </div>
                     <figure class="shot">
-                        <img src="img/margincheck/menu.png" width="1920" height="1290" alt="메뉴 화면. 메뉴별 판매 순위" loading="lazy">
+                        <a href="img/margincheck/menu.png" data-zoom="pc">
+                            <picture>
+                                <source media="(max-width: 560px)" srcset="img/margincheck/menu-m.png" width="780" height="644">
+                                <img src="img/margincheck/menu.png" width="1920" height="1290" alt="메뉴 화면. 메뉴별 판매 순위" loading="lazy">
+                            </picture>
+                        </a>
                     </figure>
                 </div>
 
                 <div class="perk">
                     <div>
-                        <h3>파일이 없어도 계산기로</h3>
-                        <p>월 매출과 평균 주문금액만 넣으면 배민·쿠팡이츠·요기요·땡겨요 요금제별로 한 달에 얼마 남는지 비교해요. 입점이나 요금제를 바꿀 때 먼저 확인해 보세요.</p>
+                        <h3>파일이 없을 때는 계산기</h3>
+                        <ul class="points">
+                            <li>월 매출과 평균 주문금액만 입력</li>
+                            <li>배민·쿠팡이츠·요기요·땡겨요 요금제별로 한 달에 남는 돈 비교</li>
+                            <li>입점이나 요금제를 바꾸기 전에 먼저 확인</li>
+                        </ul>
                     </div>
                     <figure class="shot">
-                        <img src="img/margincheck/calculator.png" width="1920" height="1290" alt="배달 순이익 계산기. 월 매출, 평균 주문금액, 재료비, 인건비 입력과 플랫폼별 순이익 표" loading="lazy">
+                        <a href="img/margincheck/calculator.png" data-zoom="pc">
+                            <picture>
+                                <source media="(max-width: 560px)" srcset="img/margincheck/calculator-m.png" width="780" height="892">
+                                <img src="img/margincheck/calculator.png" width="1920" height="1290" alt="배달 순이익 계산기. 플랫폼과 요금제별 중개이용료와 순이익 표" loading="lazy">
+                            </picture>
+                        </a>
                     </figure>
                 </div>
             </div>
@@ -113,52 +159,75 @@
         <div class="wrap">
             <div class="section-head">
                 <h2>사용 방법</h2>
-                <p>PC든 휴대폰이든 브라우저만 있으면 됩니다.</p>
+                <p>PC든 휴대폰이든 브라우저만 있으면 충분</p>
             </div>
             <ol class="steps">
                 <li>
                     <h3>배달앱 사장님 사이트에서 정산 엑셀 받기</h3>
-                    <p>앱마다 받는 곳이 달라요. 마진체크의 <a href="https://margincheck.store/guide" target="_blank" rel="noopener">다운로드 가이드</a>에 화면 사진과 함께 정리돼 있어요.</p>
-                    <p class="tip">배민 정산명세서는 이메일로 오고, 비밀번호는 <strong>생년월일 6자리</strong>예요.</p>
+                    <ul class="points">
+                        <li>앱마다 받는 곳이 다름. 화면 사진은 마진체크의 <a href="https://margincheck.store/guide" target="_blank" rel="noopener">다운로드 가이드</a>에 정리</li>
+                    </ul>
+                    <p class="tip">배민 정산명세서는 이메일로 도착, 비밀번호는 <strong>생년월일 6자리</strong></p>
                 </li>
                 <li>
                     <h3>[분석하기] → [내 정산 파일 올리기]</h3>
-                    <p>여러 앱 파일을 한꺼번에 올려도 돼요. 어느 앱 파일인지 알아서 구분합니다.</p>
+                    <ul class="points">
+                        <li>여러 앱 파일을 한꺼번에 올려도 됨</li>
+                        <li>어느 앱 파일인지 자동 구분</li>
+                    </ul>
                 </li>
                 <li>
                     <h3>보고 싶은 칸 누르기</h3>
-                    <p>매출(얼마 팔았나), 메뉴(뭐가 팔렸나), 정산·수수료(얼마 빠졌나), 순이익(얼마 남았나), 월간 요약(PDF 저장).</p>
+                    <ul class="points">
+                        <li>매출: 얼마 팔았나</li>
+                        <li>메뉴: 뭐가 팔렸나</li>
+                        <li>정산·수수료: 얼마 빠졌나</li>
+                        <li>순이익: 얼마 남았나</li>
+                        <li>월간 요약: PDF 저장</li>
+                    </ul>
                 </li>
                 <li>
                     <h3>다음 달에도 올리기</h3>
-                    <p>올린 결과는 그 브라우저에 쌓여서, 달마다 올리면 지난달과 비교할 수 있어요.</p>
+                    <ul class="points">
+                        <li>올린 결과는 그 브라우저에 저장</li>
+                        <li>달마다 올리면 지난달과 비교 가능</li>
+                    </ul>
                 </li>
             </ol>
         </div>
     </section>
 
-    <section class="section">
+    <section class="section" id="help">
         <div class="wrap">
             <div class="section-head">
                 <h2>자주 묻는 질문</h2>
             </div>
             <div class="faq">
-                <details>
-                    <summary>정산 파일이 다른 곳으로 가지 않나요?</summary>
+                <details id="my-file">
+                    <summary>정산 파일이 다른 곳으로 갈 걱정</summary>
                     <div class="answer">
-                        <p>네. 엑셀을 읽고 계산하는 일은 모두 내 브라우저 안에서 하고, 파일을 서버로 보내지 않아요. 분석 결과도 그 브라우저에만 저장됩니다.</p>
+                        <ul class="points">
+                            <li>파일을 서버로 보내지 않음. 읽기와 계산 모두 내 브라우저 안에서 처리</li>
+                            <li>분석 결과도 그 브라우저에만 저장</li>
+                        </ul>
                     </div>
                 </details>
-                <details>
-                    <summary>수수료율이 바뀌면요?</summary>
+                <details id="fee-rate">
+                    <summary>수수료율이 바뀌었을 때</summary>
                     <div class="answer">
-                        <p>수수료율을 미리 정해 두지 않고 올린 정산 파일에서 거꾸로 계산해요. 정책이 바뀌어도 새 파일만 올리면 따라갑니다.</p>
+                        <ul class="points">
+                            <li>수수료율을 미리 정해 두지 않고, 올린 정산 파일에서 거꾸로 계산</li>
+                            <li>정책이 바뀌어도 새 파일만 올리면 반영</li>
+                        </ul>
                     </div>
                 </details>
-                <details>
-                    <summary>배민 파일로는 시간대·메뉴가 안 보여요</summary>
+                <details id="baemin-file">
+                    <summary>배민 파일에서 시간대·메뉴가 안 보임</summary>
                     <div class="answer">
-                        <p>배민 정산명세서에는 날짜별 합계만 있고 주문 시각과 메뉴가 없어서 그래요. 시간대·메뉴 분석은 주문별 내역이 있는 파일에서만 됩니다.</p>
+                        <ul class="points">
+                            <li>배민 정산명세서에는 날짜별 합계만 있고 주문 시각과 메뉴 없음</li>
+                            <li>시간대·메뉴 분석은 주문별 내역이 있는 파일에서만 가능</li>
+                        </ul>
                     </div>
                 </details>
             </div>
@@ -184,8 +253,8 @@
 <footer class="foot">
     <div class="wrap">
         <div>
-            <p>선의로 만들어 무료로 나누는 프로그램입니다. 사용 중 생긴 문제는 개발자가 책임지기 어려운 점 양해 부탁드립니다.</p>
-            <p>도움이 되셨다면 커피 한잔으로도 충분합니다. 다음 업데이트를 만드는 힘이 됩니다.</p>
+            <p>선의로 만들어 무료로 나누는 프로그램. 사용 중 생긴 문제는 책임지기 어려운 점 양해 부탁.</p>
+            <p>후원은 커피 한잔이면 충분. 다음 업데이트를 만드는 힘.</p>
         </div>
         <nav aria-label="문의">
             <a href="https://open.kakao.com/o/s4DLFNYh" target="_blank" rel="noopener noreferrer">개발자 문의 (카카오톡 오픈채팅)</a>
@@ -193,6 +262,6 @@
         </nav>
     </div>
 </footer>
-<script src="js/site.js?v=20261111"></script>
+<script src="js/site.js?v=20261224-2"></script>
 </body>
 </html>
