@@ -140,7 +140,7 @@ function showToast(message) {
     toast.textContent = message;
     toast.classList.add('show');
     clearTimeout(showToast.timer);
-    showToast.timer = setTimeout(() => toast.classList.remove('show'), 2200);
+    showToast.timer = setTimeout(() => toast.classList.remove('show'), 3000);
 }
 
 /**
@@ -179,7 +179,7 @@ function showSiteUrl() {
 function bindCopy() {
     document.querySelectorAll('[data-copy]').forEach(btn => {
         btn.addEventListener('click', async () => {
-            showToast(await copyText(btn.dataset.copy) ? btn.dataset.copyDone || '복사됨' : '복사 실패. 직접 입력 필요');
+            showToast(await copyText(btn.dataset.copy) ? btn.dataset.copyDone || '복사됨' : btn.dataset.copyFail || '복사 실패. 직접 입력 필요');
         });
     });
 }
@@ -205,6 +205,7 @@ function bindShare() {
 
 /**
  * data-mobile-only 링크: 휴대폰 앱에서만 열린다. PC 에서는 대신 안내하고 값을 복사해 둔다.
+ * 후원 페이지에서만 쓰므로 알림도 친절한 말투로 쓴다
  */
 function bindMobileOnly() {
     if (IS_PHONE) {
@@ -214,7 +215,7 @@ function bindMobileOnly() {
         a.addEventListener('click', async e => {
             e.preventDefault();
             const copied = await copyText(a.dataset.mobileCopy);
-            showToast(`${a.dataset.mobileOnly} ${copied ? '계좌번호 복사됨' : '계좌번호는 직접 입력'}`);
+            showToast(`${a.dataset.mobileOnly} ${copied ? '계좌번호를 복사해 두었어요.' : '계좌번호를 직접 적어 주세요.'}`);
         });
     });
 }
